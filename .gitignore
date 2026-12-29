@@ -1,0 +1,14 @@
+data/
+.env
+backend/.env
+frontend/.env
+*.gz
+*.feather
+*.parquet
+*channel_mapping*
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+frontend/dist/
+.pytest_cache/
