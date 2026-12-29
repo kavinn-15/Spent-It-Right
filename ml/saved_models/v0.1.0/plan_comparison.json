@@ -1,0 +1,18 @@
+{
+  "budget": 1000000,
+  "optimized_plan": {
+    "expected_views": 1027893,
+    "spend": 830028,
+    "creators": 11
+  },
+  "most_followed_baseline": {
+    "expected_views": 101439,
+    "spend": 849577,
+    "creators": 4
+  },
+  "without_trend_scout": {
+    "expected_views": 1497363,
+    "creators": 11,
+    "picks_changed": 12
+  }
+}

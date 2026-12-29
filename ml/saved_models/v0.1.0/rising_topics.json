@@ -1,0 +1,402 @@
+[
+  {
+    "topic": "the dance awards",
+    "recent_count": 210,
+    "prev_count": 0,
+    "ratio": 210.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "nationals",
+    "recent_count": 231,
+    "prev_count": 2,
+    "ratio": 115.5,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "orlando",
+    "recent_count": 102,
+    "prev_count": 1,
+    "ratio": 102.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "canadian dance company",
+    "recent_count": 74,
+    "prev_count": 0,
+    "ratio": 74.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "sdcc 2019",
+    "recent_count": 70,
+    "prev_count": 0,
+    "ratio": 70.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "sdcc",
+    "recent_count": 68,
+    "prev_count": 0,
+    "ratio": 68.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "san diego comic con",
+    "recent_count": 68,
+    "prev_count": 0,
+    "ratio": 68.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "comic con",
+    "recent_count": 68,
+    "prev_count": 0,
+    "ratio": 68.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "sdcc interview",
+    "recent_count": 67,
+    "prev_count": 0,
+    "ratio": 67.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "comic con interview",
+    "recent_count": 67,
+    "prev_count": 0,
+    "ratio": 67.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "top pakistani dramas",
+    "recent_count": 265,
+    "prev_count": 4,
+    "ratio": 66.25,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "best pakistani dramas",
+    "recent_count": 265,
+    "prev_count": 4,
+    "ratio": 66.25,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "latest pakistani dramas",
+    "recent_count": 265,
+    "prev_count": 4,
+    "ratio": 66.25,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "drama 2019",
+    "recent_count": 265,
+    "prev_count": 4,
+    "ratio": 66.25,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "teamfight tactics",
+    "recent_count": 64,
+    "prev_count": 0,
+    "ratio": 64.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "vlad's dance company",
+    "recent_count": 59,
+    "prev_count": 0,
+    "ratio": 59.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "tft",
+    "recent_count": 52,
+    "prev_count": 0,
+    "ratio": 52.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "teamfight tactics guide",
+    "recent_count": 47,
+    "prev_count": 0,
+    "ratio": 47.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "e3 2019",
+    "recent_count": 43,
+    "prev_count": 0,
+    "ratio": 43.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "tft lol",
+    "recent_count": 41,
+    "prev_count": 0,
+    "ratio": 41.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "aether",
+    "recent_count": 40,
+    "prev_count": 1,
+    "ratio": 40.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "tft guide",
+    "recent_count": 40,
+    "prev_count": 0,
+    "ratio": 40.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "teri berukhi",
+    "recent_count": 40,
+    "prev_count": 0,
+    "ratio": 40.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "latest pakistani drama",
+    "recent_count": 269,
+    "prev_count": 7,
+    "ratio": 38.429,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "the shareef show",
+    "recent_count": 37,
+    "prev_count": 0,
+    "ratio": 37.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "vods",
+    "recent_count": 36,
+    "prev_count": 0,
+    "ratio": 36.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "rcs",
+    "recent_count": 36,
+    "prev_count": 1,
+    "ratio": 36.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "fgc",
+    "recent_count": 36,
+    "prev_count": 0,
+    "ratio": 36.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "geo dramas",
+    "recent_count": 282,
+    "prev_count": 8,
+    "ratio": 35.25,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "corbucci eats",
+    "recent_count": 34,
+    "prev_count": 1,
+    "ratio": 34.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "#mediacon",
+    "recent_count": 33,
+    "prev_count": 0,
+    "ratio": 33.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "funny photos",
+    "recent_count": 33,
+    "prev_count": 0,
+    "ratio": 33.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "funny pictures",
+    "recent_count": 33,
+    "prev_count": 0,
+    "ratio": 33.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "chief minister",
+    "recent_count": 32,
+    "prev_count": 1,
+    "ratio": 32.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "homefront the revolution (video game)",
+    "recent_count": 32,
+    "prev_count": 1,
+    "ratio": 32.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "vacation vlog",
+    "recent_count": 32,
+    "prev_count": 1,
+    "ratio": 32.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "england vacation",
+    "recent_count": 32,
+    "prev_count": 0,
+    "ratio": 32.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "funny pics",
+    "recent_count": 32,
+    "prev_count": 0,
+    "ratio": 32.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "p&p production",
+    "recent_count": 30,
+    "prev_count": 0,
+    "ratio": 30.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "gmi",
+    "recent_count": 86,
+    "prev_count": 3,
+    "ratio": 28.667,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "attitudepop",
+    "recent_count": 43,
+    "prev_count": 2,
+    "ratio": 21.5,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "dejah",
+    "recent_count": 59,
+    "prev_count": 3,
+    "ratio": 19.667,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "mirah",
+    "recent_count": 59,
+    "prev_count": 3,
+    "ratio": 19.667,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "kam",
+    "recent_count": 59,
+    "prev_count": 3,
+    "ratio": 19.667,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "jigga jd",
+    "recent_count": 59,
+    "prev_count": 3,
+    "ratio": 19.667,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "felicitation",
+    "recent_count": 36,
+    "prev_count": 2,
+    "ratio": 18.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "collector",
+    "recent_count": 36,
+    "prev_count": 2,
+    "ratio": 18.0,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "chittoor",
+    "recent_count": 35,
+    "prev_count": 2,
+    "ratio": 17.5,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "tirupati",
+    "recent_count": 35,
+    "prev_count": 2,
+    "ratio": 17.5,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  },
+  {
+    "topic": "pradyumna",
+    "recent_count": 35,
+    "prev_count": 2,
+    "ratio": 17.5,
+    "window": "2019-06-06 to 2019-08-01",
+    "label": "historical, as of 2019-08-01"
+  }
+]

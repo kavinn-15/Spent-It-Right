@@ -1,0 +1,50 @@
+{
+  "model_version": "v0.1.0",
+  "sim_date": "2019-08-01",
+  "lightgbm_test": {
+    "mae": 50522.7,
+    "rmse": 401132.13,
+    "log_mae": 1.1134,
+    "coverage_80": 0.8013,
+    "mean_width": 173224.33,
+    "n": 3775
+  },
+  "baseline_recent_average": {
+    "mae": 81316.19,
+    "rmse": 417159.97,
+    "log_mae": 1.4797,
+    "coverage_80": 0.0003,
+    "mean_width": 0.0,
+    "n": 3775
+  },
+  "baseline_gemini_200": {
+    "status": "not yet run (requires GEMINI_API_KEY)"
+  },
+  "by_creator_size": {
+    "small_under_50k": {
+      "mae": 10126.24,
+      "rmse": 51495.0,
+      "log_mae": 0.9449,
+      "coverage_80": 0.8299,
+      "mean_width": 29974.83,
+      "n": 1323
+    },
+    "mid_50k_to_500k": {
+      "mae": 19937.31,
+      "rmse": 132706.97,
+      "log_mae": 1.1609,
+      "coverage_80": 0.7949,
+      "mean_width": 70004.86,
+      "n": 1965
+    },
+    "large_500k_plus": {
+      "mae": 283674.23,
+      "rmse": 1081209.44,
+      "log_mae": 1.3797,
+      "coverage_80": 0.7495,
+      "mean_width": 978861.59,
+      "n": 487
+    }
+  },
+  "q_offset": 0.11489
+}

@@ -1,0 +1,35 @@
+{
+  "version": "v0.1.0",
+  "data_hash": "13b88b94fafba18cef89ead348cb4ca8bd575c51a4081440d14348fdf620eb06",
+  "split_dates": {
+    "train_end": "2018-05-30 00:00:00",
+    "val_end": "2018-11-19 00:00:00",
+    "cal_end": "2019-03-06 00:00:00"
+  },
+  "features": [
+    "past_subs",
+    "median_past_views",
+    "mean_past_views",
+    "past_like_ratio",
+    "spread_log_views",
+    "history_count",
+    "cat_code",
+    "pca_0",
+    "pca_1",
+    "pca_2",
+    "pca_3",
+    "pca_4",
+    "pca_5",
+    "pca_6",
+    "pca_7",
+    "pca_8",
+    "pca_9",
+    "pca_10",
+    "pca_11",
+    "pca_12",
+    "pca_13",
+    "pca_14",
+    "pca_15"
+  ],
+  "q_offset": 0.1148853764204607
+}

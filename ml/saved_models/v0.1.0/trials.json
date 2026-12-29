@@ -1,0 +1,635 @@
+{
+  "seed": 42,
+  "trials": [
+    {
+      "trial": 0,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13669,
+      "best_iter": 224
+    },
+    {
+      "trial": 1,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13988,
+      "best_iter": 400
+    },
+    {
+      "trial": 2,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.05,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13833,
+      "best_iter": 75
+    },
+    {
+      "trial": 3,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14424,
+      "best_iter": 89
+    },
+    {
+      "trial": 4,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.03,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13247,
+      "best_iter": 159
+    },
+    {
+      "trial": 5,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 20,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14335,
+      "best_iter": 399
+    },
+    {
+      "trial": 6,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.03,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13351,
+      "best_iter": 195
+    },
+    {
+      "trial": 7,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.02,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13421,
+      "best_iter": 397
+    },
+    {
+      "trial": 8,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14017,
+      "best_iter": 87
+    },
+    {
+      "trial": 9,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 20,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14396,
+      "best_iter": 102
+    },
+    {
+      "trial": 10,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.03,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13247,
+      "best_iter": 159
+    },
+    {
+      "trial": 11,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13636,
+      "best_iter": 282
+    },
+    {
+      "trial": 12,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 20,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13913,
+      "best_iter": 194
+    },
+    {
+      "trial": 13,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13692,
+      "best_iter": 56
+    },
+    {
+      "trial": 14,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.1352,
+      "best_iter": 391
+    },
+    {
+      "trial": 15,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13686,
+      "best_iter": 107
+    },
+    {
+      "trial": 16,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14378,
+      "best_iter": 149
+    },
+    {
+      "trial": 17,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 20,
+        "learning_rate": 0.08,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13728,
+      "best_iter": 60
+    },
+    {
+      "trial": 18,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.03,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13587,
+      "best_iter": 353
+    },
+    {
+      "trial": 19,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13795,
+      "best_iter": 230
+    },
+    {
+      "trial": 20,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13915,
+      "best_iter": 110
+    },
+    {
+      "trial": 21,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14052,
+      "best_iter": 192
+    },
+    {
+      "trial": 22,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.1433,
+      "best_iter": 114
+    },
+    {
+      "trial": 23,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14303,
+      "best_iter": 91
+    },
+    {
+      "trial": 24,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.137,
+      "best_iter": 221
+    },
+    {
+      "trial": 25,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13835,
+      "best_iter": 54
+    },
+    {
+      "trial": 26,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 80,
+        "learning_rate": 0.05,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14272,
+      "best_iter": 119
+    },
+    {
+      "trial": 27,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.03,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13994,
+      "best_iter": 147
+    },
+    {
+      "trial": 28,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 20,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.144,
+      "best_iter": 290
+    },
+    {
+      "trial": 29,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13681,
+      "best_iter": 129
+    },
+    {
+      "trial": 30,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 95,
+        "min_data_in_leaf": 20,
+        "learning_rate": 0.03,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 1.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13942,
+      "best_iter": 93
+    },
+    {
+      "trial": 31,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 15,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.02,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14387,
+      "best_iter": 400
+    },
+    {
+      "trial": 32,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 63,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.08,
+        "feature_fraction": 0.6,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 0.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.14389,
+      "best_iter": 71
+    },
+    {
+      "trial": 33,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 120,
+        "learning_rate": 0.03,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.85,
+        "bagging_freq": 1,
+        "lambda_l2": 5.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13702,
+      "best_iter": 400
+    },
+    {
+      "trial": 34,
+      "params": {
+        "objective": "quantile",
+        "alpha": 0.5,
+        "num_leaves": 31,
+        "min_data_in_leaf": 40,
+        "learning_rate": 0.08,
+        "feature_fraction": 1.0,
+        "bagging_fraction": 0.7,
+        "bagging_freq": 1,
+        "lambda_l2": 10.0,
+        "seed": 42,
+        "verbose": -1
+      },
+      "val_log_mae": 1.13657,
+      "best_iter": 116
+    }
+  ]
+}
